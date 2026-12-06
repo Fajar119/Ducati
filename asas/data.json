@@ -1,0 +1,182 @@
+
+{
+  "status": "success",
+  "message": "Data produk berhasil diambil",
+  "data": [
+{
+  "id": 1,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnq-T_9c3jXlKgo0fAMe8pJuidWkQSgx3AjssjmgkUOQ&s=10",
+  "name": "Panigale V2",
+  "price": 60000,
+  "category": "Superbike",
+  "description": ""
+},
+{
+  "id": 2,
+  "image": "https://ducatiasiapacific.com/wp-content/uploads/2024/12/Streetfighter-V4-S-MY25-Model-Blocks-630x390-1.png",
+  "name": "Streetfighter V4",
+  "price": 47500,
+  "category": "Naked Sport",
+  "description": "A naked sport motorcycle with high power, an aggressive design, and modern technology."
+},
+{
+  "id": 3,
+  "image": "https://imgcdn.oto.com/large/gallery/color/69/954/ducati-monster-color-152109.jpg",
+  "name": "Monster SP",
+  "price": 27500,
+  "category": "Naked Bike",
+  "description": "A minimalist-style motorcycle with a sporty character; it is lightweight and comfortable to ride."
+},
+{
+  "id": 4,
+  "image": "https://ducatiasiapacific.com/indonesia/wp-content/uploads/sites/17/2021/05/MTS-V4-R-01-Book-testride_630x390-v02.png",
+  "name": " Multistrada V4",
+  "price": 42500,
+  "category": "Adventure Touring",
+  "description": "An adventure touring motorcycle designed for long-distance travel, featuring advanced technology."
+},
+{
+  "id": 5,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF_c1BHzIjZ9f6grTby1lZcOKMudvK37_oIQBvTD5NSw&s=10",
+  "name": " Diavel V4",
+  "price": 50000,
+  "category": "Power Cruiser",
+  "description": "A premium motorcycle with a muscular design, a V4 engine, and a bold riding character."
+},
+{
+  "id": 6,
+  "image": "https://cdn.bikedekho.com/processedimages/ducati/superleggera-v4/source/superleggera-v468b6a95cf02a2.jpg",
+  "name": " Superlegerra V4",
+  "price": 115000,
+  "category": "Superbike",
+  "description": "An ultra-lightweight sportbike, featuring power, speed, and technology derived from MotoGP."
+},
+{
+  "id": 7,
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBnLbFma4qzw5c-EDK_FZBBHCfs5LxgdztTFiAbEnVmbRz7lW2lrE3qLc&s=10",
+  "name": "Panigale 899",
+  "price": 15490,
+  "category": "Superbike",
+  "description": "A sportbike with stable power yet extraordinary performance—perfect for beginners just entering the world of superbikes."
+},
+{
+  "id": 8,
+  "image": "https://cdns.klimg.com/bola.net/library/upload/13/2023/01/ducati_8b04aa7.jpg",
+  "name": " Desmosedici",
+  "price": 3000000,
+  "category": "Prototype",
+  "description": "A prototype motorcycle designed specifically for MotoGP racing—legal only for use on circuits—commanding a staggering price and offering an exceptional level of exclusivity."
+},
+{
+  "id": 9,
+  "image": "https://ducatiasiapacific.com/indonesia/wp-content/uploads/sites/17/2026/02/Panigale-V4-S-7G-MY25-Model-Preview-1050x650_v02.webp",
+  "name": " Panigale V4S",
+  "price": 41990,
+  "category": "Superbike",
+  "description": "A sportbike featuring power, high engine performance, and premium features, equipped with a V4 engine."
+},
+     {
+      "id": 10,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQKXDevc8nJkdTR98DYOal0MZJSMW92pooA87qATu4BhhjmNnWOzeKOJuc&s=10",
+      "name": "Hypermortard V4",
+      "price": 20290,
+      "category": "Adventure Touring",
+      "description": "An adventure motorcycle with a rugged design, suitable for travel across various terrains."
+    },
+    
+    {
+      "id": 11,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA6n_QkSWHM1Y6AQdPeG-UoZg9nkazK5BL6L1myCu1qw&s=10",
+      "name": "keychain 01",
+      "price": 2.48,
+      "category": "Merchantdise",
+      "description": "Exclusive Ducati keychain"
+    },
+
+     {
+      "id": 12,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyxTVyc2VYYLfcv6OtFH7PecRYK505a1HsvwotOHZFlA&s=10",
+      "name": "keychain 02",
+      "price": 2.73,
+      "category": "Merchantdise",
+      "description": "Exclusive Ducati keychain"
+    },
+
+     {
+      "id": 13,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1FotHxrwgFNsqZJs1nbX5zAT20mQ5fsxOI4VISGXJmw&s=10",
+      "name": "keychain 03",
+      "price": 2.23,
+      "category": "Merchantdise",
+      "description": "Exclusive Ducati keychain"
+    },
+
+     {
+      "id": 14,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFbX3bfSs-U-8glq9i72zlmW-v6tU4dvmvyJvjrOQCeQ&s",
+      "name": "Ducati Lenovo Cap",
+      "price": 24.82,
+      "category": "Merchantdise",
+      "description": "A red cap, characteristic of Ducati, featuring accents from Lenovo—the factory team's title sponsor."
+    },
+
+     {
+      "id": 15,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlK5sMFhyDPxbAItXn7NGXIc1aZgT96i1hn2H89nED_A&s=10",
+      "name": "Black-Red Corse",
+      "price": 40,
+      "category": "Merchantdise",
+      "description": "Black t-shirt featuring red Ducati Corse logo accents and premium material"
+    },
+
+     {
+      "id": 16,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST368M4riqJ0WUaTKvMVASekxVw2jIzV2OhzE6RtwTtg&s=10",
+      "name": "White Corse",
+      "price": 40,
+      "category": "Merchantdise",
+      "description": "White T-shirt with the Ducati Corse logo—a second option alongside the (Black-Red Corse) version."
+    },
+
+     {
+      "id": 17,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPXO37_O56lIPdEH3v_jjWdPpjHXjax5Sh-deuQaSM5A&s=10",
+      "name": "Ducati Lenovo T-shirt",
+      "price": 45,
+      "category": "Merchantdise",
+      "description": "Official T-shirt from the Ducati Lenovo GP25 factory team. Experience the thrill of being part of the extended Ducati Lenovo Team family."
+    },
+     {
+      "id": 18,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsdCG3-hV5BOH_u-fKfjYPHaUvKnvxi_VEQnZFoL5Rrw&s=10",
+      "name": "Coffe Tumbler",
+      "price": 20,
+      "category": "Merchantdise",
+      "description": "A tumbler made from premium stainless steel, featuring an airtight interior and a coffee filter. This bottle is also lightweight enough to take along while traveling, allowing you to enjoy your coffee on the go."
+    },
+    {
+      "id": 19,
+      "image": "https://demonrace.com/1612-large_default/ducati-corse-replica-team-motogp24-sweatshirt.jpg",
+      "name": "Ducati Lenovo Hoodie",
+      "price": 20,
+      "category": "Merchantdise",
+      "description": "a premium-quality hoodie featuring Ducati’s signature red design and its main sponsor, Lenovo"
+    },
+    {
+      "id": 20,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY6TzK5dDYRrzDd9xjCvrOreTxM-o3dqANC6JRj99YvJWZMHwl6pHBth0&s=10",
+      "name": "Coffe Tumbler",
+      "price": 20,
+      "category": "Merchantdise",
+      "description": "A 1:1 scale replica of the MotoGP World Championship trophy, featuring details such as the rider's name and the year of their championship win. Perfect as a display piece or a collectible for MotoGP fans."
+    },
+     {
+      "id": 21,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS8otYRRV_76s-qQfvxCNoQrqYsg-qfMDiqG8f99Jel-c6q0PrXiEtmgGo&s=10",
+      "name": "Carbon Tumbler",
+      "price": 21,
+      "category": "Merchantdise",
+      "description": "A super-premium tumbler crafted from stainless steel, featuring an airtight lid and an outer coating made of carbon fiber."
+    }
+  ]
+}
